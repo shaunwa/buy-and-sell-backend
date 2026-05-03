@@ -22,7 +22,7 @@
     "@hapi/hapi": "19.1.1",
     "@hapi/inert": "6.0.1",
     "mysql": "2.18.1",
-    "uuid": "7.0.3"
+    "uuid": "14.0.0"
   },
   "devDependencies": {
     "@babel/cli": "7.8.4",
